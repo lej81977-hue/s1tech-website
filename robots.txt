@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 관리용 경로 (해당 시)
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+Sitemap: https://www.s1tech.kr/sitemap.xml
